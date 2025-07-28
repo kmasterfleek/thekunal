@@ -3,60 +3,56 @@ export const ProjectsSection = () => {
     {
       title: "A zine of \"unsolvable\" questions",
       description: "Collection of the questions that keep me awake at night",
-      status: "brewing"
+      status: "BREWING",
+      statusColor: "retro-purple"
     },
     {
       title: "A short video essay on how laughter unlocks learning",
-      description: "Exploring the neuroscience of joy and curiosity",
-      status: "scripting"
+      description: "Exploring the neuroscience of joy and curiosity", 
+      status: "SCRIPTING",
+      statusColor: "retro-blue"
     },
     {
       title: "A recipe series based on emotional states",
       description: "What to cook when you're feeling... everything",
-      status: "testing"
+      status: "TESTING",
+      statusColor: "retro-orange"
     },
     {
       title: "A problem-solving playground",
       description: "Frameworks + weird tools for thinking differently",
-      status: "building"
+      status: "BUILDING", 
+      statusColor: "retro-green"
     }
   ];
 
-  const getStatusColor = (status: string) => {
-    switch (status) {
-      case "brewing": return "text-neon-purple";
-      case "scripting": return "text-neon-blue";
-      case "testing": return "text-neon-orange";
-      case "building": return "text-neon-pink";
-      default: return "text-muted-foreground";
-    }
-  };
-
   return (
-    <section className="py-24 px-6 bg-gradient-to-b from-background to-muted/20">
+    <section className="py-24 px-6 bg-muted/20">
       <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center bg-gradient-primary bg-clip-text text-transparent">
-          Work in Progress
-        </h2>
-        <p className="text-center text-muted-foreground mb-16 text-lg">
-          (Just Like Me)
-        </p>
+        <div className="text-center mb-16 bg-background border-2 border-retro-yellow p-6 shadow-pixel">
+          <h2 className="text-3xl md:text-4xl font-bold text-retro-yellow font-pixel uppercase tracking-wider mb-2">
+            &gt; WORK IN PROGRESS_
+          </h2>
+          <p className="text-muted-foreground font-mono">
+            (JUST LIKE ME)
+          </p>
+        </div>
         
         <div className="space-y-6">
           {projects.map((project, index) => (
             <div 
               key={index}
-              className="p-6 rounded-xl border border-border/30 bg-card/30 backdrop-blur-sm hover:bg-card/50 transition-all duration-300 hover:scale-[1.02]"
+              className="bg-card/90 border-2 border-border p-6 shadow-pixel hover:animate-glitch transition-all duration-100 font-mono"
             >
-              <div className="flex justify-between items-start mb-3">
-                <h3 className="text-xl font-semibold text-foreground">
-                  {project.title}
+              <div className="flex justify-between items-start mb-3 flex-wrap gap-2">
+                <h3 className="text-lg font-bold text-foreground font-pixel">
+                  &gt; {project.title.toUpperCase()}
                 </h3>
-                <span className={`text-sm font-medium ${getStatusColor(project.status)} uppercase tracking-wider`}>
-                  {project.status}
+                <span className={`text-sm font-bold text-${project.statusColor} font-pixel uppercase tracking-wider px-3 py-1 border border-${project.statusColor} animate-blink`}>
+                  [{project.status}]
                 </span>
               </div>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="text-muted-foreground leading-relaxed pl-4">
                 {project.description}
               </p>
             </div>
