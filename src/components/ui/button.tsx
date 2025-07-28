@@ -18,6 +18,10 @@ const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        // 80s Technicolor Neon Variants
+        neon: "bg-gradient-primary text-primary-foreground hover:shadow-glow-primary transition-all duration-300 hover:scale-105",
+        "outline-neon": "border-2 border-neon-blue bg-transparent text-neon-blue hover:bg-neon-blue hover:text-background hover:shadow-glow-primary transition-all duration-300",
+        "ghost-neon": "text-neon-pink hover:bg-neon-pink/10 hover:text-neon-pink hover:shadow-glow-secondary transition-all duration-300",
       },
       size: {
         default: "h-10 px-4 py-2",
