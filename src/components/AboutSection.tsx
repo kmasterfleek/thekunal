@@ -34,7 +34,7 @@ export const AboutSection = () => {
           <div className="order-1 lg:order-2 space-y-8 text-lg leading-relaxed font-mono">
             <div className="bg-card/80 border-l-4 border-retro-green p-6">
               <p className="text-muted-foreground">
-                Even as a kid, I was the one asking "why?" and then actually trying to figure it out. I don't collect facts — I collect meaning.
+                Even as a kid, I was the one asking "how?" and then actually trying to figure it out. I don't collect facts — I collect meaning.
               </p>
             </div>
             
