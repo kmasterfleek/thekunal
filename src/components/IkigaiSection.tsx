@@ -27,7 +27,7 @@ export const IkigaiSection = () => {
   ];
 
   return (
-    <section className="py-24 px-6 bg-background relative">
+    <section className="py-24 px-6 bg-background relative overflow-hidden">
       {/* ASCII art background pattern */}
       <div className="absolute inset-0 opacity-5 font-mono text-xs leading-none">
         <div className="grid grid-cols-20 gap-1 h-full">
