@@ -5,24 +5,28 @@ export const ProjectsSection = () => {
       description: "Omega School for perceptual learning, $LOVELB for community abundance.",
       status: "BUILDING",
       statusColor: "retro-green",
+      link: "https://omega-school.lovable.app",
     },
     {
       title: "AI PARENTOLOGY",
-      description: "We are all parenting AI in this incredible, fragile moment.",
+      description: "We are all parenting AI into this world.",
       status: "EXPLORING",
       statusColor: "retro-purple",
+      link: "https://aiparentology.com",
     },
     {
       title: "SUPERLEADERS.IO",
-      description: "Creating cohorts of agentic leaders through relationships and technical courage",
+      description: "Creating cohorts of agentic leaders.",
       status: "BUILDING",
       statusColor: "retro-blue",
+      link: "https://superleaders.io",
     },
     {
       title: "BUILDING COUNTER MOMENTUM",
-      description: "We're going to own our digital future. Big tech had its moment, now it's ours.",
+      description: "Big tech had its moment, now it's ours.",
       status: "IGNITING",
       statusColor: "retro-orange",
+      link: undefined,
     },
   ];
 
@@ -37,22 +41,27 @@ export const ProjectsSection = () => {
         </div>
 
         <div className="space-y-6">
-          {projects.map((project, index) => (
-            <div
-              key={index}
-              className="bg-card/90 border-2 border-border p-6 shadow-pixel hover:animate-glitch transition-all duration-100 font-mono"
-            >
-              <div className="flex justify-between items-start mb-3 flex-wrap gap-2">
-                <h3 className="text-lg font-bold text-foreground font-pixel">&gt; {project.title.toUpperCase()}</h3>
-                <span
-                  className={`text-sm font-bold text-${project.statusColor} font-pixel uppercase tracking-wider px-3 py-1 border border-${project.statusColor} animate-blink`}
-                >
-                  [{project.status}]
-                </span>
-              </div>
-              <p className="text-muted-foreground leading-relaxed pl-4">{project.description}</p>
-            </div>
-          ))}
+          {projects.map((project, index) => {
+            const Wrapper = project.link ? 'a' : 'div';
+            const wrapperProps = project.link ? { href: project.link, target: "_blank", rel: "noopener noreferrer" } : {};
+            return (
+              <Wrapper
+                key={index}
+                {...wrapperProps}
+                className={`block bg-card/90 border-2 border-border p-6 shadow-pixel hover:animate-glitch transition-all duration-100 font-mono ${project.link ? 'cursor-pointer hover:border-retro-green' : ''}`}
+              >
+                <div className="flex justify-between items-start mb-3 flex-wrap gap-2">
+                  <h3 className="text-lg font-bold text-foreground font-pixel">&gt; {project.title.toUpperCase()}</h3>
+                  <span
+                    className={`text-sm font-bold text-${project.statusColor} font-pixel uppercase tracking-wider px-3 py-1 border border-${project.statusColor} animate-blink`}
+                  >
+                    [{project.status}]
+                  </span>
+                </div>
+                <p className="text-muted-foreground leading-relaxed pl-4">{project.description}</p>
+              </Wrapper>
+            );
+          })}
         </div>
       </div>
     </section>
