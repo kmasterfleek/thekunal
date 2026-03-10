@@ -5,24 +5,28 @@ export const ProjectsSection = () => {
       description: "Omega School for perceptual learning, $LOVELB for community abundance.",
       status: "BUILDING",
       statusColor: "retro-green",
+      link: "https://omega-school.lovable.app",
     },
     {
       title: "AI PARENTOLOGY",
-      description: "We are all parenting AI in this incredible, fragile moment.",
+      description: "We are all parenting AI into this world.",
       status: "EXPLORING",
       statusColor: "retro-purple",
+      link: "https://aiparentology.com",
     },
     {
       title: "SUPERLEADERS.IO",
-      description: "Creating cohorts of agentic leaders through relationships and technical courage",
+      description: "Creating cohorts of agentic leaders.",
       status: "BUILDING",
       statusColor: "retro-blue",
+      link: "https://superleaders.io",
     },
     {
       title: "BUILDING COUNTER MOMENTUM",
-      description: "We're going to own our digital future. Big tech had its moment, now it's ours.",
+      description: "Big tech had its moment, now it's ours.",
       status: "IGNITING",
       statusColor: "retro-orange",
+      link: undefined,
     },
   ];
 
