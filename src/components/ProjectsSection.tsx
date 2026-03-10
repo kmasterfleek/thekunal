@@ -1,28 +1,28 @@
 export const ProjectsSection = () => {
   const projects = [
     {
-      title: "A zine of \"unsolvable\" questions",
-      description: "Collection of the questions that keep me awake at night",
-      status: "BREWING",
+      title: "DIGITAL SOVEREIGNTY",
+      description: "Omega School for perceptual learning, $LOVELB for community abundance.",
+      status: "BUILDING",
+      statusColor: "retro-green"
+    },
+    {
+      title: "AI PARENTOLOGY",
+      description: "We are all parenting AI into this world.",
+      status: "EXPLORING",
       statusColor: "retro-purple"
     },
     {
-      title: "A short video essay on how laughter unlocks learning",
-      description: "Exploring the neuroscience of joy and curiosity", 
-      status: "SCRIPTING",
+      title: "SUPERLEADERS.IO",
+      description: "Creating cohorts of agentic leaders.",
+      status: "BUILDING",
       statusColor: "retro-blue"
     },
     {
-      title: "A recipe series based on emotional states",
-      description: "What to cook when you're feeling... everything",
-      status: "TESTING",
+      title: "BUILDING COUNTER MOMENTUM",
+      description: "Big tech had its moment, now it's ours.",
+      status: "IGNITING",
       statusColor: "retro-orange"
-    },
-    {
-      title: "A problem-solving playground",
-      description: "Frameworks + weird tools for thinking differently",
-      status: "BUILDING", 
-      statusColor: "retro-green"
     }
   ];
 
